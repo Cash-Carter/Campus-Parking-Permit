@@ -6,7 +6,11 @@ public class MonthsModifier implements RateModifier {
 
     private int months;
 
-    public MonthsModifier(int months) {
+    public int getMonths() {return months;}
+
+    public MonthsModifier(int months) throws Exception {
+        if (months < 1 || months > 12)
+            throw new Exception("Months must be between 1 and 12 inclusive.");
         this.months = months;
     }
 
