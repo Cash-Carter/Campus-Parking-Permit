@@ -1,8 +1,8 @@
-package model;
+package campusparkingpermit.model;
 
 import java.math.BigDecimal;
 
-import model.modifiers.CommuterPermitDiscount;
+import campusparkingpermit.model.modifiers.CommuterPermitDiscount;
 
 public final class CommuterPermit extends Permit {
 

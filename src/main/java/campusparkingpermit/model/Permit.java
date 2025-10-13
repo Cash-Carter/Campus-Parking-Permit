@@ -1,10 +1,10 @@
-package model;
+package campusparkingpermit.model;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
-import model.modifiers.*;
+import campusparkingpermit.model.modifiers.*;
 
 public abstract class Permit implements Validatable {
 

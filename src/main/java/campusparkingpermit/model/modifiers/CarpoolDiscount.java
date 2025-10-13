@@ -1,4 +1,4 @@
-package model.modifiers;
+package campusparkingpermit.model.modifiers;
 
 import java.math.BigDecimal;
 

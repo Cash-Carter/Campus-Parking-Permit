@@ -1,17 +1,19 @@
+package campusparkingpermit;
+
 import java.math.BigDecimal;
 import java.text.NumberFormat;
 import java.util.Scanner;
 
-import model.CommuterPermit;
-import model.Permit;
-import model.RateModifierTrace;
-import model.ResidentPermit;
-import model.modifiers.CampusFee;
-import model.modifiers.CarpoolDiscount;
-import model.modifiers.CommuterPermitDiscount;
-import model.modifiers.MonthsModifier;
-import model.modifiers.MotorcycleVehicleModifier;
-import model.modifiers.SuvVehicleModifier;
+import campusparkingpermit.model.CommuterPermit;
+import campusparkingpermit.model.Permit;
+import campusparkingpermit.model.RateModifierTrace;
+import campusparkingpermit.model.ResidentPermit;
+import campusparkingpermit.model.modifiers.CampusFee;
+import campusparkingpermit.model.modifiers.CarpoolDiscount;
+import campusparkingpermit.model.modifiers.CommuterPermitDiscount;
+import campusparkingpermit.model.modifiers.MonthsModifier;
+import campusparkingpermit.model.modifiers.MotorcycleVehicleModifier;
+import campusparkingpermit.model.modifiers.SuvVehicleModifier;
 
 public class Main {
 

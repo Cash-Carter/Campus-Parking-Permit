@@ -1,4 +1,4 @@
-package model;
+package campusparkingpermit.model;
 
 import java.math.BigDecimal;
 
