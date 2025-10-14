@@ -1,7 +1,5 @@
 import static org.junit.Assert.*;
 
-import java.math.BigDecimal;
-
 import org.junit.Test;
 
 import campusparkingpermit.model.CommuterPermit;
